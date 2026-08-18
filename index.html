@@ -6,7 +6,7 @@
 
   <title>Smart Digital Services</title>
 
-  <meta name="description" content="Smart Digital Services offers affordable Resume, Thumbnail, Instagram Post, Typing and Logo Design services.">
+  <meta name="description" content="Affordable Resume, Thumbnail, Instagram Post, Typing and Logo Design services.">
 
   <style>
     * {
@@ -21,13 +21,12 @@
     }
 
     body {
-      background: #f6f8fc;
+      background: #f5f7fb;
       color: #1f2937;
-      line-height: 1.6;
     }
 
     header {
-      background: #ffffff;
+      background: white;
       padding: 18px 7%;
       display: flex;
       justify-content: space-between;
@@ -47,8 +46,8 @@
     nav a {
       text-decoration: none;
       color: #333;
-      margin-left: 22px;
-      font-weight: 600;
+      margin-left: 20px;
+      font-weight: bold;
     }
 
     nav a:hover {
@@ -56,44 +55,39 @@
     }
 
     .hero {
-      padding: 90px 7%;
       text-align: center;
+      padding: 90px 7%;
       background: linear-gradient(135deg, #2563eb, #7c3aed);
       color: white;
     }
 
     .hero h1 {
       font-size: 48px;
-      margin-bottom: 18px;
+      margin-bottom: 15px;
     }
 
     .hero p {
-      font-size: 20px;
+      font-size: 19px;
       max-width: 700px;
       margin: auto;
       margin-bottom: 30px;
     }
 
-    .btn {
+    .hero-btn {
       display: inline-block;
+      background: white;
+      color: #2563eb;
       padding: 13px 25px;
       border-radius: 8px;
       text-decoration: none;
       font-weight: bold;
-      margin: 6px;
-      background: white;
-      color: #2563eb;
-    }
-
-    .btn:hover {
-      transform: translateY(-2px);
     }
 
     section {
       padding: 70px 7%;
     }
 
-    .section-title {
+    .title {
       text-align: center;
       font-size: 34px;
       margin-bottom: 40px;
@@ -107,7 +101,7 @@
 
     .card {
       background: white;
-      padding: 30px 22px;
+      padding: 30px 20px;
       border-radius: 15px;
       text-align: center;
       box-shadow: 0 5px 20px rgba(0,0,0,0.08);
@@ -115,7 +109,7 @@
     }
 
     .card:hover {
-      transform: translateY(-6px);
+      transform: translateY(-5px);
     }
 
     .icon {
@@ -124,29 +118,34 @@
     }
 
     .card h3 {
-      margin-bottom: 10px;
       font-size: 21px;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #666;
+      min-height: 55px;
     }
 
     .price {
       color: #2563eb;
-      font-size: 22px;
+      font-size: 23px;
       font-weight: bold;
       margin: 15px 0;
     }
 
-    .order-btn {
+    .order {
       display: inline-block;
-      background: #2563eb;
+      background: #16a34a;
       color: white;
-      padding: 10px 20px;
+      padding: 11px 22px;
       border-radius: 7px;
       text-decoration: none;
       font-weight: bold;
     }
 
-    .order-btn:hover {
-      background: #1d4ed8;
+    .order:hover {
+      background: #15803d;
     }
 
     .about {
@@ -158,6 +157,7 @@
       max-width: 750px;
       margin: auto;
       font-size: 18px;
+      color: #555;
     }
 
     .contact {
@@ -165,12 +165,23 @@
     }
 
     .contact-box {
+      background: white;
       max-width: 600px;
       margin: auto;
-      background: white;
       padding: 35px;
       border-radius: 15px;
       box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    }
+
+    .whatsapp {
+      display: inline-block;
+      margin-top: 20px;
+      background: #16a34a;
+      color: white;
+      padding: 13px 25px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
     }
 
     footer {
@@ -192,11 +203,7 @@
       }
 
       .hero h1 {
-        font-size: 35px;
-      }
-
-      .hero p {
-        font-size: 17px;
+        font-size: 36px;
       }
     }
   </style>
@@ -204,122 +211,242 @@
 
 <body>
 
-  <header>
-    <div class="logo">Smart Digital Services</div>
+<header>
 
-    <nav>
-      <a href="#home">Home</a>
-      <a href="#services">Services</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+  <div class="logo">
+    Smart Digital Services
+  </div>
 
-  <section class="hero" id="home">
-    <h1>Smart Digital Services</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
 
-    <p>
-      Affordable and professional digital services for students,
-      creators, job seekers and small businesses.
-    </p>
+</header>
 
-    <a href="#services" class="btn">View Services</a>
-    <a href="#contact" class="btn">Order Now</a>
-  </section>
 
-  <section id="services">
+<section class="hero" id="home">
 
-    <h2 class="section-title">Our Services</h2>
+  <h1>Smart Digital Services</h1>
 
-    <div class="services">
+  <p>
+    Affordable and professional digital services for students,
+    creators, job seekers and small businesses.
+  </p>
 
-      <div class="card">
-        <div class="icon">📄</div>
-        <h3>Resume / CV</h3>
-        <p>Professional and attractive Resume or CV design.</p>
-        <div class="price">₹199</div>
-        <a href="#contact" class="order-btn">Order Now</a>
-      </div>
+  <a href="#services" class="hero-btn">
+    View Services
+  </a>
 
-      <div class="card">
-        <div class="icon">🖼️</div>
-        <h3>YouTube Thumbnail</h3>
-        <p>Eye-catching thumbnails for your YouTube videos.</p>
-        <div class="price">₹99</div>
-        <a href="#contact" class="order-btn">Order Now</a>
-      </div>
+</section>
 
-      <div class="card">
-        <div class="icon">📱</div>
-        <h3>Instagram Post</h3>
-        <p>Beautiful social media posts for Instagram and Facebook.</p>
-        <div class="price">₹99</div>
-        <a href="#contact" class="order-btn">Order Now</a>
-      </div>
 
-      <div class="card">
-        <div class="icon">⌨️</div>
-        <h3>Typing / PDF to Word</h3>
-        <p>Accurate typing and PDF to Word conversion services.</p>
-        <div class="price">₹99</div>
-        <a href="#contact" class="order-btn">Order Now</a>
-      </div>
+<section id="services">
 
-      <div class="card">
-        <div class="icon">🎨</div>
-        <h3>Simple Logo Design</h3>
-        <p>Clean and simple logos for small businesses and creators.</p>
-        <div class="price">₹199</div>
-        <a href="#contact" class="order-btn">Order Now</a>
-      </div>
+  <h2 class="title">
+    Our Services
+  </h2>
 
-    </div>
-  </section>
+  <div class="services">
 
-  <section class="about" id="about">
 
-    <h2 class="section-title">Why Choose Us?</h2>
+    <!-- Resume -->
 
-    <p>
-      Smart Digital Services provides affordable digital solutions
-      with a focus on quality, simple communication and quick delivery.
-      Our goal is to help students, creators, job seekers and small
-      businesses get professional digital work at affordable prices.
-    </p>
+    <div class="card">
 
-  </section>
+      <div class="icon">📄</div>
 
-  <section class="contact" id="contact">
-
-    <h2 class="section-title">Place Your Order</h2>
-
-    <div class="contact-box">
-
-      <h3>Ready to order?</h3>
+      <h3>
+        Resume / CV
+      </h3>
 
       <p>
-        Contact us with the service you need and we will get back to you.
+        Professional and attractive Resume or CV design.
       </p>
 
-      <br>
+      <div class="price">
+        ₹199
+      </div>
 
-      <p><strong>WhatsApp:</strong> Coming Soon</p>
-
-      <p><strong>Email:</strong> Coming Soon</p>
-
-      <br>
-
-      <a href="mailto:your-email@example.com" class="order-btn">
-        Contact Us
+      <a
+        class="order"
+        href="https://wa.me/919919119272?text=Hello%20Smart%20Digital%20Services%2C%20I%20want%20to%20order%20a%20Resume%20%2F%20CV%20for%20%E2%82%B9199."
+        target="_blank">
+        Order on WhatsApp
       </a>
 
     </div>
 
-  </section>
 
-  <footer>
-    <p>© 2026 Smart Digital Services. All Rights Reserved.</p>
-  </footer>
+    <!-- Thumbnail -->
+
+    <div class="card">
+
+      <div class="icon">🖼️</div>
+
+      <h3>
+        YouTube Thumbnail
+      </h3>
+
+      <p>
+        Eye-catching thumbnails for YouTube videos.
+      </p>
+
+      <div class="price">
+        ₹99
+      </div>
+
+      <a
+        class="order"
+        href="https://wa.me/919919119272?text=Hello%20Smart%20Digital%20Services%2C%20I%20want%20to%20order%20a%20YouTube%20Thumbnail%20for%20%E2%82%B999."
+        target="_blank">
+        Order on WhatsApp
+      </a>
+
+    </div>
+
+
+    <!-- Instagram -->
+
+    <div class="card">
+
+      <div class="icon">📱</div>
+
+      <h3>
+        Instagram Post
+      </h3>
+
+      <p>
+        Beautiful posts for Instagram and Facebook.
+      </p>
+
+      <div class="price">
+        ₹99
+      </div>
+
+      <a
+        class="order"
+        href="https://wa.me/919919119272?text=Hello%20Smart%20Digital%20Services%2C%20I%20want%20to%20order%20an%20Instagram%20Post%20for%20%E2%82%B999."
+        target="_blank">
+        Order on WhatsApp
+      </a>
+
+    </div>
+
+
+    <!-- Typing -->
+
+    <div class="card">
+
+      <div class="icon">⌨️</div>
+
+      <h3>
+        PDF to Word
+      </h3>
+
+      <p>
+        Accurate typing and PDF to Word conversion.
+      </p>
+
+      <div class="price">
+        ₹99
+      </div>
+
+      <a
+        class="order"
+        href="https://wa.me/919919119272?text=Hello%20Smart%20Digital%20Services%2C%20I%20want%20to%20order%20PDF%20to%20Word%20Typing%20for%20%E2%82%B999."
+        target="_blank">
+        Order on WhatsApp
+      </a>
+
+    </div>
+
+
+    <!-- Logo -->
+
+    <div class="card">
+
+      <div class="icon">🎨</div>
+
+      <h3>
+        Simple Logo Design
+      </h3>
+
+      <p>
+        Clean and simple logos for businesses and creators.
+      </p>
+
+      <div class="price">
+        ₹199
+      </div>
+
+      <a
+        class="order"
+        href="https://wa.me/919919119272?text=Hello%20Smart%20Digital%20Services%2C%20I%20want%20to%20order%20a%20Simple%20Logo%20for%20%E2%82%B9199."
+        target="_blank">
+        Order on WhatsApp
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<section class="about" id="about">
+
+  <h2 class="title">
+    Why Choose Us?
+  </h2>
+
+  <p>
+    Smart Digital Services provides affordable digital solutions
+    with simple communication and quick delivery. We help students,
+    creators, job seekers and small businesses with professional
+    digital work.
+  </p>
+
+</section>
+
+
+<section class="contact" id="contact">
+
+  <h2 class="title">
+    Place Your Order
+  </h2>
+
+  <div class="contact-box">
+
+    <h3>
+      Ready to order?
+    </h3>
+
+    <p>
+      Click the button below and send us your requirement on WhatsApp.
+    </p>
+
+    <a
+      class="whatsapp"
+      href="https://wa.me/919919119272?text=Hello%20Smart%20Digital%20Services%2C%20I%20want%20to%20place%20an%20order."
+      target="_blank">
+      💬 Chat on WhatsApp
+    </a>
+
+  </div>
+
+</section>
+
+
+<footer>
+
+  <p>
+    © 2026 Smart Digital Services. All Rights Reserved.
+  </p>
+
+</footer>
 
 </body>
 </html>
